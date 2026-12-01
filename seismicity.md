@@ -11,6 +11,10 @@ For this automated process the 7-day <a href="https://earthquake.usgs.gov/earthq
 
 Events are displayed top (newest) to bottom (oldest). No liability is taken for the accuracy, completeness or timeliness of the data/figures.
 
+![us6000uee5](assets/images/seismicity/us6000uee5.png)
+
+![us6000uei4](assets/images/seismicity/us6000uei4.png)
+
 ![ci41581136](assets/images/seismicity/ci41581136.png)
 
 ![us6000ue3p](assets/images/seismicity/us6000ue3p.png)

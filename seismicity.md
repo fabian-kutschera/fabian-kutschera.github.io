@@ -11,6 +11,8 @@ For this automated process the 7-day <a href="https://earthquake.usgs.gov/earthq
 
 Events are displayed top (newest) to bottom (oldest). No liability is taken for the accuracy, completeness or timeliness of the data/figures.
 
+![us7000u727](assets/images/seismicity/us7000u727.png)
+
 ![us7000u61t](assets/images/seismicity/us7000u61t.png)
 
 ![aka2026yltogv](assets/images/seismicity/aka2026yltogv.png)
